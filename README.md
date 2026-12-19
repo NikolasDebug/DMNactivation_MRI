@@ -1,14 +1,17 @@
-Python Assignment completed in Jupyter Notebook
+Title: Default Mode Network brain data analysis
 
-Default Mode Network activation: 
-Posterior Cingulate Cortex, medial Prefrontal Cortex, inferior Paerietal areas
-- MRI evidence from a wide range of research
+((Based on MRI evidence with a wide range of research, focused on following brain areas: Posterior Cingulate Cortex, medial Prefrontal Cortex, inferior Parietal areas))
+by Nikolaos Papadopoulos
+19/12/2026
 
+This project shortly visualyzes and handles DMN activation maps (averaged across research, incl. FDR analyses, etc.*) using python (3.12.4 version)
 Procedure Includes: 
-pulling the functional data and anatomical scan files, 
-visualizing activation given threshold and coordinates, 
-and plotting the distribution of positive z scores across voxels
+i) pulling the functional data and anatomical scan files, 
+ii) visualizing activation given threshold and coordinates, 
+iii) and plotting the distribution of positive z scores across voxels
 
-, coded in python 3.12.4 with nilearn, nibabel, matplotlib
+libraries included : nilearn (load imaging files), nibabel (visualize-plot brain), matplotlib (figure formats)
 
-By Nikolas Pap.
+
+*more info on neurosynth: https://neurosynth.org/analyses/terms/dmn/
+
